@@ -1,0 +1,25 @@
+
+#dragBox {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+#dropZone {
+    width: 200px;
+    height: 200px;
+    border: 2px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    text-align: center;
+}
